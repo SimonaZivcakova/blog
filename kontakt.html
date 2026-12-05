@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta description="Blog s článkami o cestovaní">
+    <title>Cestovný blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="blue">Cestovateľský</span><span class="black">Blog</span>
+        </div>
+        <div class="nav-btn">
+            <nav>
+            <a href="index.html" >Domov</a>
+            <a href="clanky.html">Články</a>
+            <a href="kontakt.html" class="active">Napíš mi</a>
+        </nav>
+        <button id="login-btn">Log in</button>
+        </div>
+        
+    </header>
+    <div class="hero">
+        <h1>Cestuj so mnou</h1>
+    </div>
+    <main>
+        <h1>Napíš mi</h1>
+        <p>
+            V prípade, že sa chcete so mnou skontaktovať, vyplňte, prosím, tento formulár a ja sa Vám ozvem naspäť:
+        </p>
+
+        <form action="https://formspree.io/f/mvkrokvq" method="POST" class="contact-form">
+        <div class="form-group">
+            <label for="name">Vaše meno</label>
+            <input type="text" id="name" name="name" placeholder="Napr. Ján Novák" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Váš e-mail</label>
+            <input type="email" id="email" name="email" placeholder="jan@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Správa</label>
+            <textarea id="message" name="message" rows="5" placeholder="Sem napíšte svoju správu..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Odoslať správu</button>
+    </form>
+    </main>
+    <footer>
+        &copy;Simona Kalinowska 2026
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
